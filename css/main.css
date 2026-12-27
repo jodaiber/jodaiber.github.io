@@ -267,7 +267,7 @@ a:not(.label):focus {
   height: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 80%;
 }
 
 #frontpage #instafeed a:hover {
