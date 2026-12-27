@@ -270,6 +270,11 @@ a:not(.label):focus {
   object-position: center center;
 }
 
+/* Leave room below the skater, even if the post URL changes. */
+#frontpage #instafeed a[title="Open ice."] img {
+  object-position: center 80%;
+}
+
 #frontpage #instafeed a:hover {
   opacity: 1;
 }
