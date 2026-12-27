@@ -267,11 +267,6 @@ a:not(.label):focus {
   height: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center center;
-}
-
-/* Leave room below the skater, even if the post URL changes. */
-#frontpage #instafeed a[title="Open ice."] img {
   object-position: center 80%;
 }
 
