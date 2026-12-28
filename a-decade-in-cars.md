@@ -23,8 +23,6 @@ permalink: /a-decade-in-cars/
 
 {% include car.html id="67A" alt="A small white delivery van beside a bicycle and a streetlamp on an Amsterdam canal" w="1600" h="2001" large="1600" scale="-1" %}
 
-## Little Fiats
-
 <div class="car-grid square">
 
 {% include car.html id="06A" alt="Small red Fiat below a shuttered window" w="1600" h="2400" large="1600" scale="1" %}
@@ -41,8 +39,6 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-## 2CVs
-
 <div class="car-grid square">
 
 {% include car.html id="71A" alt="Two-tone Citroën 2CV outside a gallery in Prague" w="640" h="640" large="640" scale="1" %}
@@ -54,8 +50,6 @@ permalink: /a-decade-in-cars/
 {% include car.html id="45C" alt="Cream Nissan Pao parked below two neatly cut trees" w="1600" h="2133" large="1600" scale="1" %}
 
 {% include car.html id="14A" alt="Orange station wagon against an orange stucco wall" w="1600" h="2133" large="1600" scale="1" %}
-
-## VW Buses
 
 <div class="car-grid">
 
@@ -87,8 +81,6 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-## Classic Sedans
-
 <div class="car-grid">
 
 {% include car.html id="41A" alt="Dark saloon on wet pavement in front of a Victorian" w="1600" h="2133" large="1600" scale="1" %}
@@ -99,8 +91,6 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-## Convertibles
-
 <div class="car-grid">
 
 {% include car.html id="11A" alt="White convertible outside a café with a green awning" w="1600" h="2133" large="1600" scale="1" %}
@@ -108,8 +98,6 @@ permalink: /a-decade-in-cars/
 {% include car.html id="07A" alt="Cream convertible against a grid of grey shutters" w="1600" h="2133" large="1600" scale="1" %}
 
 </div>
-
-## Coupés
 
 <div class="car-grid">
 
@@ -119,8 +107,6 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-## Red Cars
-
 <div class="car-grid square">
 
 {% include car.html id="42D" alt="Red car between two garage doors" w="1600" h="2133" large="1600" scale="1" %}
@@ -128,8 +114,6 @@ permalink: /a-decade-in-cars/
 {% include car.html id="10A" alt="Burgundy saloon below three rows of windows" w="1600" h="2000" large="1600" scale="1" %}
 
 </div>
-
-## 911s
 
 <div class="car-grid">
 
