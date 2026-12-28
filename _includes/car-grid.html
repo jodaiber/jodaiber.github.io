@@ -61,16 +61,40 @@
   .car-grid.square img[src$="/25A-800.webp"] {
     --car-focus: 50% 92%;
   }
-  /* Keep both bumpers while excluding the foreground foot and the white car. */
-  .photos figure:has(img[src$="/63A-800.webp"]) {
+  /* Clip the edges of rotated photographs. */
+  .photos
+    figure:has(
+      img:is(
+          [src$="/63A-800.webp"],
+          [src$="/45C-800.webp"],
+          [src$="/17A-800.webp"],
+          [src$="/42D-800.webp"]
+        )
+    ) {
     overflow: hidden;
   }
   .photos img[src$="/63A-800.webp"] {
-    rotate: 1.3deg;
+    rotate: 0.35deg;
     scale: 1.2;
     transform-origin: 72% 51%;
   }
   .photos h2 {
     scroll-margin-top: 5rem;
+  }
+  .photos img[src$="/45C-800.webp"] {
+    rotate: 1.85deg;
+    scale: 1.046;
+  }
+  .photos img[src$="/39A-800.webp"] {
+    rotate: -0.44deg;
+    scale: 1.012;
+  }
+  .photos img[src$="/17A-800.webp"] {
+    rotate: 1.05deg;
+    scale: 1.028;
+  }
+  .photos img[src$="/42D-800.webp"] {
+    rotate: -0.5deg;
+    scale: 1.014;
   }
 </style>
