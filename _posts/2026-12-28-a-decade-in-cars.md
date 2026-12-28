@@ -87,13 +87,7 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-<div class="car-grid">
-
 {% include car.html id="11A" alt="White convertible outside a café with a green awning" w="1600" h="2133" large="1600" scale="1" %}
-
-{% include car.html id="07A" alt="Cream convertible against a grid of grey shutters" w="1600" h="2133" large="1600" scale="1" %}
-
-</div>
 
 <div class="car-grid">
 
