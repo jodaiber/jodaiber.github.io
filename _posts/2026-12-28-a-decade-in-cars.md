@@ -29,11 +29,11 @@ permalink: /a-decade-in-cars/
 
 {% include car.html id="25A" alt="Cream Fiat 500 beside an Amsterdam canal at dusk, with warm light in the windows" w="1600" h="2401" large="1600" scale="1" %}
 
-{% include car.html id="69A" alt="White Fiat 500 outside a hardware shop in Rome" w="989" h="989" large="989" scale="1" %}
+{% include car.html id="37A" alt="Blue Fiat 500 under an expanse of blue sky" w="1600" h="2400" large="1600" scale="1" %}
 
 {% include car.html id="68A" alt="Black Fiat 500 parked beside an Amsterdam canal" w="1600" h="1854" large="1600" scale="-1" %}
 
-{% include car.html id="37A" alt="Blue Fiat 500 under an expanse of blue sky" w="1600" h="2400" large="1600" scale="1" %}
+{% include car.html id="69A" alt="White Fiat 500 outside a hardware shop in Rome" w="989" h="989" large="989" scale="1" %}
 
 {% include car.html id="12A" alt="Red Fiat 500 in a leafy courtyard" w="1586" h="1983" large="1586" scale="-1" %}
 
