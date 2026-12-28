@@ -21,7 +21,7 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-{% include car.html id="67A" alt="A small white delivery van beside a bicycle and a streetlamp on an Amsterdam canal" w="1600" h="2001" large="1600" scale="-1" %}
+{% include car.html id="67A" alt="A small white delivery van beside a bicycle and a streetlamp on an Amsterdam canal" w="1600" h="2001" large="1600" scale="1" %}
 
 <div class="car-grid square">
 
