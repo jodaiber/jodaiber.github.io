@@ -1,0 +1,4 @@
+<!-- prettier-ignore -->
+<figure style="max-width:800px;margin:0 auto var(--car-space,2.5rem);min-width:0;width:100%">
+  <img src="{{ '/images/cars/' | relative_url }}{{ include.id }}-800.webp" srcset="{{ '/images/cars/' | relative_url }}{{ include.id }}-800.webp {% if include.large == '640' %}640w{% else %}800w, {{ '/images/cars/' | relative_url }}{{ include.id }}-1600.webp {{ include.large }}w{% endif %}" sizes="(max-width: 832px) calc(100vw - 32px), 800px" width="{{ include.w }}" height="{{ include.h }}" style="display:block;width:100%;height:auto;aspect-ratio:var(--car-ratio,auto);transform:scaleX({{ include.scale }});object-fit:cover;object-position:var(--car-focus,center)" alt="{{ include.alt | escape }}" loading="lazy" decoding="async" />
+</figure>

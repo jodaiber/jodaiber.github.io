@@ -1,0 +1,88 @@
+<style>
+  .car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(4px, 1vw, 14px);
+    max-width: 1200px;
+    margin: 0 auto 2.5rem;
+    --car-space: 0;
+    --car-ratio: 4/5;
+    --car-focus: 50% 100%;
+  }
+  .car-grid:has(> figure:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 800px;
+  }
+  .car-grid.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  @media (max-width: 720px) {
+    .car-grid.four {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .photos .car-grid.square {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 650px;
+    --car-ratio: 1;
+    --car-focus: 50% 85%;
+  }
+  .photos .car-grid.square:has(> figure:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 980px;
+  }
+  /* Match the silver coupé's framing only when the copper car is in a grid. */
+  .car-grid figure {
+    overflow: hidden;
+  }
+  .car-grid img[src$="/43D-800.webp"] {
+    scale: 1.68;
+    transform-origin: 44% 40%;
+  }
+  .car-grid:has(> figure:nth-child(8):last-child) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  /* Level the bus bodywork and match the two vans' apparent widths. */
+  .car-grid img[src$="/51C-800.webp"] {
+    translate: 2% 0;
+    rotate: 4.95deg;
+    scale: 1.18;
+    transform-origin: 50% 25%;
+  }
+  .car-grid img[src$="/56A-800.webp"] {
+    rotate: 1.85deg;
+    scale: 1.41;
+    transform-origin: 50% 52%;
+  }
+  .photos .car-grid.square:has(> figure:nth-child(6)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1080px;
+  }
+  .car-grid img[src$="/06A-800.webp"] {
+    rotate: -3.2deg;
+    scale: 1.23;
+    transform-origin: 59% 80%;
+    --car-focus: 50% 83%;
+  }
+  .car-grid.square img[src$="/37A-800.webp"] {
+    scale: 1.61;
+    transform-origin: 52% 86%;
+  }
+  .car-grid.square img[src$="/27A-800.webp"] {
+    rotate: -1.5deg;
+    scale: 1.035;
+    transform-origin: 67% 72%;
+  }
+  /* Keep both bumpers while excluding the foreground foot and the white car. */
+  .photos figure:has(img[src$="/63A-800.webp"]) {
+    overflow: hidden;
+  }
+  .photos img[src$="/63A-800.webp"] {
+    rotate: 1.3deg;
+    scale: 1.2;
+    transform-origin: 72% 51%;
+  }
+  .photos h2 {
+    scroll-margin-top: 5rem;
+  }
+</style>
