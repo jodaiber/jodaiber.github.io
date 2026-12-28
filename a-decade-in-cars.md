@@ -73,13 +73,9 @@ permalink: /a-decade-in-cars/
 
 {% include car.html id="49B" alt="Yellow coupé in a patch of sun" w="1600" h="2133" large="1600" scale="1" %}
 
-<div class="car-grid">
-
 {% include car.html id="63A" alt="Olive saloon between two arched shop windows" w="1600" h="2133" large="1600" scale="1" %}
 
 {% include car.html id="17A" alt="Pale green car in dappled light outside a brownstone" w="1600" h="2133" large="1600" scale="-1" %}
-
-</div>
 
 <div class="car-grid">
 
