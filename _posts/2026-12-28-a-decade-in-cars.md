@@ -102,5 +102,3 @@ permalink: /a-decade-in-cars/
 {% include car.html id="64A" alt="Red Porsche 911 in front of a painted wall" w="1600" h="2133" large="1600" scale="1" %}
 
 </div>
-
-{% include car.html id="19A" alt="White van glimpsed between shop signs on a narrow street" w="1600" h="2400" large="1600" scale="-1" %}
