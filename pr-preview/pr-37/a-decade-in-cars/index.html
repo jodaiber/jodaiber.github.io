@@ -94,17 +94,41 @@
   .car-grid.square img[src$="/25A-800.webp"] {
     --car-focus: 50% 92%;
   }
-  /* Keep both bumpers while excluding the foreground foot and the white car. */
-  .photos figure:has(img[src$="/63A-800.webp"]) {
+  /* Clip the edges of rotated photographs. */
+  .photos
+    figure:has(
+      img:is(
+          [src$="/63A-800.webp"],
+          [src$="/45C-800.webp"],
+          [src$="/17A-800.webp"],
+          [src$="/42D-800.webp"]
+        )
+    ) {
     overflow: hidden;
   }
   .photos img[src$="/63A-800.webp"] {
-    rotate: 1.3deg;
+    rotate: 0.35deg;
     scale: 1.2;
     transform-origin: 72% 51%;
   }
   .photos h2 {
     scroll-margin-top: 5rem;
+  }
+  .photos img[src$="/45C-800.webp"] {
+    rotate: 1.85deg;
+    scale: 1.046;
+  }
+  .photos img[src$="/39A-800.webp"] {
+    rotate: -0.44deg;
+    scale: 1.012;
+  }
+  .photos img[src$="/17A-800.webp"] {
+    rotate: 1.05deg;
+    scale: 1.028;
+  }
+  .photos img[src$="/42D-800.webp"] {
+    rotate: -0.5deg;
+    scale: 1.014;
   }
 </style>
 
@@ -155,7 +179,7 @@
 
 <!-- prettier-ignore -->
 <figure style="max-width:800px;margin:0 auto var(--car-space,2.5rem);min-width:0;width:100%">
-  <img src="/pr-preview/pr-37/images/cars/37A-800.webp" srcset="/pr-preview/pr-37/images/cars/37A-800.webp 800w, /pr-preview/pr-37/images/cars/37A-1600.webp 1600w" sizes="(max-width: 832px) calc(100vw - 32px), 800px" width="1600" height="2400" style="display:block;width:100%;height:auto;aspect-ratio:var(--car-ratio,auto);transform:scaleX(1);object-fit:cover;object-position:var(--car-focus,center)" alt="Blue Fiat 500 under an expanse of blue sky" loading="lazy" decoding="async" />
+  <img src="/pr-preview/pr-37/images/cars/25A-800.webp" srcset="/pr-preview/pr-37/images/cars/25A-800.webp 800w, /pr-preview/pr-37/images/cars/25A-1600.webp 1600w" sizes="(max-width: 832px) calc(100vw - 32px), 800px" width="1600" height="2401" style="display:block;width:100%;height:auto;aspect-ratio:var(--car-ratio,auto);transform:scaleX(1);object-fit:cover;object-position:var(--car-focus,center)" alt="Cream Fiat 500 beside an Amsterdam canal at dusk, with warm light in the windows" loading="lazy" decoding="async" />
 </figure>
 
 
@@ -173,7 +197,7 @@
 
 <!-- prettier-ignore -->
 <figure style="max-width:800px;margin:0 auto var(--car-space,2.5rem);min-width:0;width:100%">
-  <img src="/pr-preview/pr-37/images/cars/25A-800.webp" srcset="/pr-preview/pr-37/images/cars/25A-800.webp 800w, /pr-preview/pr-37/images/cars/25A-1600.webp 1600w" sizes="(max-width: 832px) calc(100vw - 32px), 800px" width="1600" height="2401" style="display:block;width:100%;height:auto;aspect-ratio:var(--car-ratio,auto);transform:scaleX(1);object-fit:cover;object-position:var(--car-focus,center)" alt="Cream Fiat 500 beside an Amsterdam canal at dusk, with warm light in the windows" loading="lazy" decoding="async" />
+  <img src="/pr-preview/pr-37/images/cars/37A-800.webp" srcset="/pr-preview/pr-37/images/cars/37A-800.webp 800w, /pr-preview/pr-37/images/cars/37A-1600.webp 1600w" sizes="(max-width: 832px) calc(100vw - 32px), 800px" width="1600" height="2400" style="display:block;width:100%;height:auto;aspect-ratio:var(--car-ratio,auto);transform:scaleX(1);object-fit:cover;object-position:var(--car-focus,center)" alt="Blue Fiat 500 under an expanse of blue sky" loading="lazy" decoding="async" />
 </figure>
 
 
