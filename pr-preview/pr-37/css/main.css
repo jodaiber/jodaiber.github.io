@@ -399,6 +399,7 @@ ul.publications li {
   padding: 0.5em 1em;
   width: 100%;
   position: fixed;
+  z-index: 1;
   top: 0;
   bottom: auto;
 
