@@ -103,13 +103,7 @@ permalink: /a-decade-in-cars/
 
 </div>
 
-<div class="car-grid square">
-
 {% include car.html id="42D" alt="Red car between two garage doors" w="1600" h="2133" large="1600" scale="1" %}
-
-{% include car.html id="10A" alt="Burgundy saloon below three rows of windows" w="1600" h="2000" large="1600" scale="1" %}
-
-</div>
 
 <div class="car-grid">
 
