@@ -59,10 +59,6 @@ permalink: /a-decade-in-cars/
 
 {% include car.html id="39A" alt="Yellow camper spanning a peach house and a green one" w="1600" h="2000" large="1600" scale="1" %}
 
-{% include car.html id="51C" alt="Green Volkswagen camper climbing a steep street" w="1600" h="2133" large="1600" scale="1" %}
-
-{% include car.html id="54B" alt="Pale yellow camper beneath a blue Victorian" w="1600" h="2133" large="1600" scale="1" %}
-
 {% include car.html id="50A" alt="Olive camper against a turquoise façade" w="1600" h="2133" large="1600" scale="1" %}
 
 {% include car.html id="56A" alt="Yellow and white Volkswagen van between two houses" w="1600" h="2133" large="1600" scale="1" %}
